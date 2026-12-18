@@ -1,0 +1,11 @@
+Dataset,Anatomy,Image_Count,Patient_Count,Annotation_Type,Source,License,Download_Status,Verification_Status
+BUSI,Breast,780,,Binary,https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset,,Pending,Pending
+DDTI,Thyroid,,,Binary,https://www.kaggle.com/datasets/dasmehdixtr/ddti-thyroid-ultrasound-images/data,,Pending,Pending
+TN3K,Thyroid,3493,,Binary,https://www.kaggle.com/datasets/tjahan/tn3k-thyroid-nodule-region-segmentation-dataset,,Pending,Pending
+CAMUS,Heart,,500,Multi-class,https://www.creatis.insa-lyon.fr/Challenge/camus/databases.html,,Pending,Pending
+CCAUI,Carotid artery,,,,https://data.mendeley.com/datasets/d4xt63mgjm/1,,Pending,Pending
+BUS-BRA,Breast,,,,https://github.com/wgomezf/BUS-BRA,,Pending,Pending
+PSFHS,Fetal anatomy,,,,,,Pending,Pending
+HC18,Fetal head,,,,https://hc18.grand-challenge.org/,,Pending,Pending
+Kidney Ultrasound,Kidney,,,,,,Pending,Pending
+Spleen Ultrasound,Spleen,,,,,,Pending,Pending
