@@ -7,9 +7,6 @@ learning-based ultrasound image segmentation, with particular
 emphasis on feature refinement, anatomical boundary preservation
 and robustness against ultrasound imaging artifacts.
 
-The study forms the research foundation of an MCA major project
-at Government Engineering College Thrissur.
-
 ## Research Objectives
 
 - Study existing ultrasound segmentation architectures.
