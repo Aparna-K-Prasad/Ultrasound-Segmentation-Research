@@ -1,0 +1,68 @@
+# Ultrasound Segmentation Research – Implementation Roadmap
+
+## Research Objective
+
+To study and implement feature refinement mechanisms proposed in six research papers for robust ultrasound image segmentation and investigate their potential for the proposed SonoRepair framework.
+
+## Implementation Plan
+
+### Experiment 1: Baseline U-Net
+- Understand encoder-decoder architecture.
+- Implement convolutional blocks.
+- Implement skip connections.
+- Generate segmentation masks.
+- Evaluate using Dice and IoU.
+
+### Experiment 2: SABR-Net
+- Study shadow-aware attention.
+- Study missing-structure inpainting.
+- Implement simplified shadow-aware feature refinement.
+- Study boundary refinement.
+
+### Experiment 3: CC-SAM
+- Study cross-feature attention.
+- Understand contextual prompting.
+- Implement simplified cross-feature fusion.
+
+### Experiment 4: BDFR-Net
+- Study dual-domain feature decoupling.
+- Implement high-frequency and low-frequency branches.
+- Implement spatial context fusion.
+- Study adaptive context alignment.
+
+### Experiment 5: HG-SemiSeg
+- Study wavelet decomposition.
+- Implement high-frequency-guided feature refinement.
+- Study feature enhancement during upsampling.
+
+### Experiment 6: RPFeaNet
+- Study progressive prompt-guided feature interaction.
+- Implement simplified progressive feature fusion.
+- Study selective-frequency decoding.
+
+### Experiment 7: BADF-Net
+- Study boundary-aware dynamic attention.
+- Implement boundary confidence estimation.
+- Implement multiscale boundary fusion.
+
+## Evaluation
+
+- Dice Similarity Coefficient
+- Intersection over Union
+- Boundary evaluation
+- Computational requirements
+- Feature visualization
+
+## Research Direction: SonoRepair
+
+Investigate task-guided identification of unreliable neural features and selective feature repair while preserving anatomically meaningful information.
+
+## Implementation Environment
+
+- Python
+- PyTorch
+- Google Colab
+- NumPy
+- OpenCV
+- Matplotlib
+- PyWavelets
